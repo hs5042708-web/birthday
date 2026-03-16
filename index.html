@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday Carol!</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <div class="stars"></div>
+
+    <div class="slider-container">
+      <div class="slide active">
+        <h1>Happy Birthday Carol!</h1>
+        <p>
+          Wishing you a day filled with elegance, joy, and all the success in
+          the world.
+        </p>
+      </div>
+
+      <div class="slide">
+        <h1>The Best Senior</h1>
+        <p>
+          "A leader is one who knows the way, goes the way, and shows the way."
+          <br />
+          Thank you for being that leader for us.
+        </p>
+      </div>
+
+      <div class="slide">
+        
+        
+        <p>Celebrating the wonderful person you are!</p>
+      </div>
+
+      <div class="slide">
+        <h1>Success & Growth</h1>
+        <p>
+          May your upcoming year be as brilliant and inspiring as your presence
+          is in this office.
+        </p>
+      </div>
+
+      <div class="slide">
+        <h1>Cheers to You!</h1>
+        <p>
+          Sending lots of love and respect your way.<br /><br />
+          <strong>— Haleema Sadia</strong>
+        </p>
+      </div>
+
+      <div class="controls">
+        <button onclick="changeSlide(-1)">Back</button>
+        <button onclick="changeSlide(1)">Next</button>
+      </div>
+   <script>
+    let current = 0;
+    const slides = document.querySelectorAll('.slide');
+
+    function changeSlide(dir) {
+        slides[current].classList.remove('active');
+        current = (current + dir + slides.length) % slides.length;
+        slides[current].classList.add('active');
+    }
+</script>
+
+</body>
+</html>

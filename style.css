@@ -1,0 +1,133 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: #0f0c29; /* Dark Night Theme */
+  background: linear-gradient(to right, #24243e, #302b63, #0f0c29);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  color: white;
+  overflow: hidden;
+}
+
+/* Animated Background Stars */
+.stars {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  background: url("https://www.transparenttextures.com/patterns/stardust.png");
+}
+
+.slider-container {
+  width: 85%;
+  max-width: 600px;
+  min-height: 450px;
+  position: relative;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.05); /* Very subtle glass */
+  backdrop-filter: blur(20px);
+  border-radius: 30px;
+  border: 1px solid rgba(255, 215, 0, 0.3); /* Gold border hint */
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+  padding: 50px 30px;
+  text-align: center;
+  animation: slideIn 1s ease-out;
+}
+
+.slide {
+  display: none;
+  animation: fadeIn 1s ease;
+}
+.slide.active {
+  display: block;
+}
+
+h1 {
+  background: linear-gradient(
+    to right,
+    #bf953f,
+    #fcf6ba,
+    #b38728,
+    #fbf5b7,
+    #aa771c
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+p {
+  color: #e0e0e0;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  font-weight: 300;
+}
+
+/* Professional Circular Image Frame */
+.image-container {
+  width: 180px;
+  height: 180px;
+  margin: 20px auto;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid #d4af37; /* Royal Gold */
+  box-shadow: 0 0 20px rgba(212, 175, 55, 0.5);
+}
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.controls {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+button {
+  background: transparent;
+  color: #d4af37;
+  border: 1px solid #d4af37;
+  padding: 10px 30px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.4s;
+  text-transform: uppercase;
+}
+
+button:hover {
+  background: #d4af37;
+  color: black;
+  box-shadow: 0 0 15px #d4af37;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes slideIn {
+  from {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
